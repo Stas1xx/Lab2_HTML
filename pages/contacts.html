@@ -2,21 +2,57 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакти</title>
 </head>
 <body>
-    <ul>
-        <li><a href="../index.html">Головна</a></li>
-        <li><a href="faq.html">Часті питання</a></li>
-        <li><a href="contacts.html">Контакти</a></li>
-    </ul>
+    <header>
+        <h1>Контакти</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Головна</a></li>
+                <li><a href="blog.html">Блог</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li><a href="team.html">Команда</a></li>
+                <li><a href="resume.html">Резюме</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h1>Контактна інформація</h1>
-    
-    <address>
-        <p>Адреса: м. Харків, вул. Диканська, 6</p>
-        <p>Телефон: <a href="tel:+380970933046">+38 (097) 093-30-46</a></p>
-        <p>Email: <a href="mailto:Stanislav.Ivanchenko@infiz.kpi.kharkov.edu.ua">stanislav.ivanchenko@kpi.kharkov.edu.ua</a></p>
-    </address>
+    <main>
+        <section>
+            <h2>Наші контакти</h2>
+            <address>
+                <p><strong>Адреса:</strong> м. Харків, вул. Кирпичова, 2</p>
+                <p><strong>Телефон:</strong> <a href="tel:+380571234567">+38 (057) 123-45-67</a></p>
+                <p><strong>Email:</strong> <a href="mailto:stanislav.ivanchenko@kpi.kharkov.ua">stanislav.ivanchenko@kpi.kharkov.ua</a></p>
+            </address>
+        </section>
+
+        <section>
+            <h2>Форма зворотного зв'язку</h2>
+            
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Ім'я:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </p>
+                <button type="submit">Надіслати</button>
+            </form>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Іванченко Станіслав.</p>
+    </footer>
 </body>
 </html>
